@@ -253,8 +253,8 @@
 
       /* Amb els enllaços nous, a pantalles mitjanes s'amaguen els menys importants perquè no es trepitgin */
       @media (max-width: 1320px) { .nav-links { gap: 18px; } .nav-links a[href="#inici"], .nav-links a[href="#premi"] { display: none; } }
-      @media (max-width: 1120px) { .nav-links a[href="#historia"], .nav-links a[href="#galeria"] { display: none; } }
-      @media (max-width: 940px) { .nav-links a[href="#premis-mehillana"], .nav-links a[href="/creacio/"] { display: none; } }
+      @media (max-width: 1120px) { .nav-links a[href="#historia"], .nav-links a[href="#galeria"], .nav-links a[href="#premis-mehillana"] { display: none; } }
+      @media (max-width: 940px) { .nav-links a[href="/creacio/"], .nav-links a[href="/cataladigital/"] { display: none; } }
 
       .nav-links a {
         position: relative;
@@ -1957,6 +1957,7 @@
           <a href="/mehillana/">Totes les eines</a>
           <a href="/cataladigital/">Català digital</a>
           <a href="/creacio/">Creació</a>
+          <a href="/blog/">Blog</a>
         </nav>
 
         <button type="button" class="boto-tema" id="boto-tema" aria-label="Canvia a mode fosc" title="Mode clar / fosc">
