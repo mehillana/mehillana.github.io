@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Com es crea /mehillana: el procés, pas a pas</title>
-<meta name="description" content="Com programa l’Etienne González Zárate les eines de /mehillana: de la idea a la publicació, amb captures reals, la cronologia de les 12 eines i les xifres del codi.">
+<title>Com es crea /mehillana: el taller, els dibuixos i el procés</title>
+<meta name="description" content="El taller de /mehillana: què vol dir el nom, com el dibuix influeix en cada eina, captures reals de l’escriptori, la música, la feina amb Claude i el procés de les 12 eines.">
 <meta name="author" content="Etienne González Zárate (/mehillana)">
 <meta property="og:type" content="article"><meta property="og:locale" content="ca_ES"><meta property="og:site_name" content="/mehillana">
 <meta property="og:title" content="Com es crea /mehillana"><meta property="og:description" content="El procés de programar /mehillana, de la idea a la publicació, amb captures reals de les 12 eines.">
@@ -15,15 +15,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Mona+Sans:wdth,wght@100..112,400..850&display=swap">
 <link rel="stylesheet" href="../comu.css?v=1">
+<style>
+figure.gran{margin:0}figure.gran img{width:100%;height:auto;border-radius:18px;border:1px solid var(--lin);display:block}
+figure figcaption{font-size:.88rem;color:var(--mut);margin-top:8px}
+.dibuix{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:start}.dibuix>*{min-width:0}
+.dibuix figure{margin:0}.dibuix img{width:100%;height:auto;border-radius:14px;border:1px solid var(--lin);display:block}
+.dibuix p{color:var(--mut);margin-top:14px}
+.galeria{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:22px}
+.galeria img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;border:1px solid var(--lin);background:#fff}
+img.estret{max-width:260px;margin:auto;width:100%!important}
+@media (max-width:760px){.dibuix{grid-template-columns:1fr}.dibuix>figure:first-child{max-width:160px}.galeria{grid-template-columns:repeat(3,1fr)}}
+</style>
 </head>
 <body>
 <main>
 <header class="cap"><a class="logo" href="../"><span>/</span>mehillana</a>
 <nav aria-label="Seccions"><a href="../">Inici</a><a href="../mehillana/">Eines</a><a href="../cataladigital/">Català digital</a><a href="./" aria-current="page">Creació</a></nav></header>
 
-<p class="et">El procés · de la idea a la publicació</p>
+<p class="et">El taller · fet a mà a Sant Cugat del Vallès</p>
 <h1>Com es crea <em>/</em>mehillana</h1>
-<p class="sub">Darrere de cada eina hi ha una idea, molts dibuixos, milers de línies de codi i moltes proves. Aquí s’explica com es fa, amb les dades i les captures reals.</p>
+<p class="sub">/mehillana no surt d’una fàbrica: surt d’un escriptori de Sant Cugat, d’una tauleta de dibuix, d’una llista de cançons i de moltes hores. Aquí t’ensenyo el taller tal com és, amb les captures de veritat.</p>
 
 <div class="xifres">
 <div><b>12</b><span>eines publicades</span></div>
@@ -31,6 +42,57 @@
 <div><b>232</b><span>commits només al desembre</span></div>
 <div><b>+70.000</b><span>línies de codi en total</span></div>
 <div><b>76</b><span>dies del primer commit al 24 de desembre</span></div>
+</div>
+
+<h2 id="nom">Què vol dir «mehillana»?</h2>
+<p class="intro">És la pregunta que es fa tothom que entra. La resposta, dibuixada:</p>
+<figure class="gran"><img src="fotos/que-vol-dir-mehillana.webp" alt="Dibuix d’en Meh, el gat-cabra, i la Llana, la cabra, amb un estel. El text explica que són dos personatges creats el 2024 que representen la innocència, la transparència i la bona teca." width="1400" height="990" loading="lazy"><figcaption>En Meh, el gat-cabra, i la Llana, la cabra: <b>Meh + Llana</b>. Dos personatges del 2024 que representen la innocència, la transparència i la bona teca.</figcaption></figure>
+
+<h2 id="dibuix">Tot comença amb un dibuix</h2>
+<p class="intro">Abans de programar, dibuixo. Vaig aprendre a l’Escola Joso i vaig guanyar un certamen de Petits Camaleons. Els personatges, els logos, els esbossos de les pantalles i les tires de La Conferència surten de la mateixa tauleta.</p>
+<div class="dibuix">
+  <figure><img src="fotos/dibuix-eines.webp" alt="Panell d’eines del programa de dibuix, amb pinzells, mides de traç i la roda de colors" width="281" height="1079" loading="lazy"><figcaption>El programa de dibuix, mentre escrivia el text de «Què vol dir mehillana?».</figcaption></figure>
+  <div>
+    <figure><img src="fotos/tira-caga-tio.webp" alt="Tira de La Conferència: «Caga tió, tió de Nadal». Uns personatges piquen el tió, que diu «Mira, els cagaré a tots una puta arengada. Primer cop que ho faig aquesta dècada? No.»" width="1400" height="990" loading="lazy"><figcaption>La tira de Nadal de La Conferència: «Caga tió, tió de Nadal».</figcaption></figure>
+    <p>El dibuix es nota a les eines: cada una té una personalitat pròpia, els textos tenen humor i molts botons i icones són fets a mà. Quan una pantalla sembla massa freda, la solució sovint és un traç.</p>
+    <p><a class="boto buit" href="../laconferencia/">Llegeix La Conferència →</a></p>
+  </div>
+</div>
+<div class="galeria">
+  <img src="/mehillana/ilustracio1.webp" alt="Il·lustració de l’Etienne" loading="lazy">
+  <img src="/mehillana/ilustracio2.webp" alt="Il·lustració de l’Etienne" loading="lazy">
+  <img src="/mehillana/ilustracio3.webp" alt="Il·lustració de l’Etienne" loading="lazy">
+  <img src="/mehillana/ilustracio4.webp" alt="Il·lustració de l’Etienne" loading="lazy">
+  <img src="/mehillana/ilustracio5.webp" alt="Il·lustració de l’Etienne" loading="lazy">
+  <img src="/mehillana/ilustracio6.webp" alt="Il·lustració de l’Etienne" loading="lazy">
+</div>
+
+<h2 id="taller">El taller, per dins</h2>
+<p class="intro">Captures reals del meu ordinador, fetes el 24 de desembre de 2026. Tria una pestanya.</p>
+<div class="pestanyes">
+<div role="tablist" aria-label="El taller">
+<button role="tab" id="t-escriptori" aria-controls="pt-escriptori">L’escriptori</button><button role="tab" id="t-carpeta" aria-controls="pt-carpeta">La carpeta</button><button role="tab" id="t-musica" aria-controls="pt-musica">La música</button><button role="tab" id="t-claude" aria-controls="pt-claude">Amb Claude</button><button role="tab" id="t-google" aria-controls="pt-google">A Google</button>
+</div>
+<div role="tabpanel" id="pt-escriptori" aria-labelledby="t-escriptori" tabindex="0" hidden><div class="panell">
+  <figure style="margin:0"><img class="estret" src="fotos/escriptori.webp" alt="Icones de l’escriptori: el pla de /mehillana, la tira de Nadal, la felicitació, la curiositat i altres dibuixos" width="307" height="474" loading="lazy"></figure>
+  <div><h3>Un escriptori de feina</h3><p>Aquí hi ha el que tinc entre mans: el pla de /mehillana (una pàgina que marco cada dia), els dibuixos acabats de fer i les idees que encara no tenen lloc. Les coses passen per l’escriptori abans d’anar a la seva carpeta.</p></div>
+</div></div>
+<div role="tabpanel" id="pt-carpeta" aria-labelledby="t-carpeta" tabindex="0" hidden><div class="panell">
+  <figure style="margin:0"><img src="fotos/carpeta.webp" alt="Carpeta mehillana a l’ordinador, amb una subcarpeta per a cada eina" width="866" height="681" loading="lazy"></figure>
+  <div><h3>Una carpeta per a cada eina</h3><p>Totes les eines viuen a <code>C:\ETIENNE\mehillana</code>, una carpeta cadascuna. A <code>_eines</code> hi ha els scripts de la Raspberry Pi. Hi ha una còpia al disc del núvol de casa, per si de cas.</p></div>
+</div></div>
+<div role="tabpanel" id="pt-musica" aria-labelledby="t-musica" tabindex="0" hidden><div class="panell">
+  <figure style="margin:0"><img src="fotos/musica.webp" alt="Llista de reproducció eichi’26 a Spotify" width="945" height="1065" loading="lazy"></figure>
+  <div><h3>La banda sonora: «eichi’26»</h3><p>Programo amb música. La meva llista d’aquest any barreja música en català, com Oques Grasses, Sopa de Cabra, Siderland o Cactus, amb pop i reggaeton d’arreu.</p><p>Si alguna eina té ritme, és per culpa d’aquesta llista.</p></div>
+</div></div>
+<div role="tabpanel" id="pt-claude" aria-labelledby="t-claude" tabindex="0" hidden><div class="panell">
+  <figure style="margin:0"><img src="fotos/claude.webp" alt="L’Etienne treballant amb Claude: a l’esquerra la conversa i a la dreta el document «El rumb de /mehillana»" width="1400" height="883" loading="lazy"></figure>
+  <div><h3>Treballant amb Claude</h3><p>Faig servir Claude, una intel·ligència artificial, com a company de feina: li explico què vull, ho fa, ho reviso i decideixo. Aquí estàvem planificant el rumb de /mehillana i aquesta mateixa pàgina.</p><p>Tot el procés el guio de principi a fi jo, que decideixo què es fa, reviso el resultat i en responc. La IA només automatitza tasques: no pren decisions pel seu compte.</p></div>
+</div></div>
+<div role="tabpanel" id="pt-google" aria-labelledby="t-google" tabindex="0" hidden><div class="panell">
+  <figure style="margin:0"><img src="fotos/google.webp" alt="Resultats de Google per a «etienne gonzález zárate», amb Galàxia.cat i mehillana.github.io" width="1097" height="790" loading="lazy"></figure>
+  <div><h3>I al final, ja surto a Google</h3><p>El 24 de desembre de 2026, buscant el meu nom, ja surten Galàxia.cat i les eines de /mehillana. És el primer pas de la visibilitat: que qui busqui eines en català les trobi.</p></div>
+</div></div>
 </div>
 
 <h2 id="proces">El procés, en sis passos</h2>
@@ -193,6 +255,9 @@
 <div class="targeta"><h3>Les teves dades, a casa</h3><p>La majoria d’eines no demanen compte i guarden tot al teu dispositiu.</p></div>
 <div class="targeta"><h3>Una persona al capdavant</h3><p>La IA ajuda a programar, però cada decisió la pren i la revisa l’Etienne.</p></div>
 </div>
+
+<h2 id="nadal">Bon Nadal!</h2>
+<figure class="gran"><img src="fotos/bon-nadal.webp" alt="Felicitació dibuixada: «/mehillana us desitja un bon Nadal i un feliç 2027»" width="1400" height="990" loading="lazy"><figcaption>/mehillana us desitja un bon Nadal i un feliç 2027.</figcaption></figure>
 
 <footer>Fet per <a href="https://mehillana.github.io/">Etienne González Zárate</a> a Sant Cugat del Vallès · Codi obert a <a href="https://github.com/mehillana">github.com/mehillana</a> · <a href="../cataladigital/">Què fem pel català →</a></footer>
 </main>
