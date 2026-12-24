@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Com es crea /mehillana: el procés, pas a pas</title>
+<meta name="description" content="Com programa l’Etienne González Zárate les eines de /mehillana: de la idea a la publicació, amb captures reals, la cronologia de les 12 eines i les xifres del codi.">
+<meta name="author" content="Etienne González Zárate (/mehillana)">
+<meta property="og:type" content="article"><meta property="og:locale" content="ca_ES"><meta property="og:site_name" content="/mehillana">
+<meta property="og:title" content="Com es crea /mehillana"><meta property="og:description" content="El procés de programar /mehillana, de la idea a la publicació, amb captures reals de les 12 eines.">
+<meta property="og:url" content="https://mehillana.github.io/creacio/"><meta property="og:image" content="https://mehillana.github.io/creacio/captures/octavia.webp">
+<link rel="canonical" href="https://mehillana.github.io/creacio/">
+<meta name="theme-color" content="#faf8f4">
+<link rel="icon" type="image/png" href="https://mehillana.github.io/mehillana/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Mona+Sans:wdth,wght@100..112,400..850&display=swap">
+<link rel="stylesheet" href="../comu.css?v=1">
+</head>
+<body>
+<main>
+<header class="cap"><a class="logo" href="../"><span>/</span>mehillana</a>
+<nav aria-label="Seccions"><a href="../">Eines</a><a href="../cataladigital/">Català digital</a><a href="./" aria-current="page">Creació</a></nav></header>
+
+<p class="et">El procés · de la idea a la publicació</p>
+<h1>Com es crea <em>/</em>mehillana</h1>
+<p class="sub">Darrere de cada eina hi ha una idea, molts dibuixos, milers de línies de codi i moltes proves. Aquí s’explica com es fa, amb les dades i les captures reals.</p>
+
+<div class="xifres">
+<div><b>12</b><span>eines publicades</span></div>
+<div><b>391</b><span>commits (canvis desats) des del 10 d’octubre de 2026</span></div>
+<div><b>232</b><span>commits només al desembre</span></div>
+<div><b>+70.000</b><span>línies de codi en total</span></div>
+<div><b>76</b><span>dies del primer commit al 24 de desembre</span></div>
+</div>
+
+<h2 id="proces">El procés, en sis passos</h2>
+<p class="intro">Tria un pas per veure com es fa. Pots moure’t entre pestanyes amb les fletxes del teclat.</p>
+<div class="pestanyes">
+<div role="tablist" aria-label="Passos del procés"><button role="tab" id="fase-idea" aria-controls="pf-idea">1. La idea</button><button role="tab" id="fase-disseny" aria-controls="pf-disseny">2. El disseny</button><button role="tab" id="fase-codi" aria-controls="pf-codi">3. La programació</button><button role="tab" id="fase-proves" aria-controls="pf-proves">4. Les proves</button><button role="tab" id="fase-publicacio" aria-controls="pf-publicacio">5. La publicació</button><button role="tab" id="fase-despres" aria-controls="pf-despres">6. I després</button></div>
+<div role="tabpanel" id="pf-idea" aria-labelledby="fase-idea" tabindex="0" hidden>
+  <div class="panell">
+    <div><h3>La idea</h3><p>Cada eina neix d’una necessitat concreta: un calendari que entengui el català, un xat que no depengui de ningú, una classe sense comptes. Sovint la idea comença amb un esbós a mà, perquè l’Etienne també és il·lustrador.</p><ul><li>Una frase que expliqui per a qui és i què resol.</li><li>Un nom curt i fàcil de recordar.</li><li>Una decisió clau: les dades es queden al teu dispositiu.</li></ul></div>
+    <figure style="margin:0"><img src="captures/laconferencia.webp" alt="" width="1100" height="688" loading="lazy"><figcaption>La Conferència: el dibuix és a l’origen de /mehillana.</figcaption></figure>
+  </div>
+</div>
+<div role="tabpanel" id="pf-disseny" aria-labelledby="fase-disseny" tabindex="0" hidden>
+  <div class="panell">
+    <div><h3>El disseny</h3><p>Abans d’escriure codi es decideix com ha de ser: colors, tipografia, què veu la persona en obrir-la i com s’hi mou. Cada eina té una personalitat pròpia, però totes segueixen les mateixes normes: llegible, en català i que funcioni al mòbil.</p><ul><li>Text en català, clar i sense anglicismes.</li><li>Botons de com a mínim 24 píxels per tocar amb el dit.</li><li>Mode clar i fosc quan té sentit.</li></ul></div>
+    <figure style="margin:0"><img src="captures/projectai.webp" alt="" width="1100" height="688" loading="lazy"><figcaption>ProjectAI: el «vidre gelatinós» és una decisió de disseny.</figcaption></figure>
+  </div>
+</div>
+<div role="tabpanel" id="pf-codi" aria-labelledby="fase-codi" tabindex="0" hidden>
+  <div class="panell">
+    <div><h3>La programació</h3><p>El codi s’escriu amb eines de programari lliure: TypeScript, React, Vite, Tailwind, three.js, Python… La intel·ligència artificial s’hi fa servir com a eina de col·laboració: tot el procés el guia de principi a fi una persona qualificada, l’Etienne González Zárate, que decideix què es fa, revisa el resultat i en respon. La IA només automatitza tasques: no pren decisions pel seu compte.</p><ul><li>Més de 70.000 línies de codi en total.</li><li>Tot el codi és obert a github.com/mehillana.</li><li>Cada canvi queda registrat en un commit amb una explicació en català.</li></ul></div>
+    <figure style="margin:0"><img src="captures/chaufa.webp" alt="" width="1100" height="688" loading="lazy"><figcaption>Chaufa executant un programa al playground.</figcaption></figure>
+  </div>
+</div>
+<div role="tabpanel" id="pf-proves" aria-labelledby="fase-proves" tabindex="0" hidden>
+  <div class="panell">
+    <div><h3>Les proves</h3><p>Abans de donar una eina per bona, es prova com la faria servir una persona de veritat, de principi a fi, a l’ordinador i al mòbil. El 24 de desembre de 2026 es van provar les 12 eines en 3 fases amb un navegador automàtic (Playwright) i es van trobar i arreglar 10 errors.</p><ul><li>Fase 1: webs de contingut (portada, Noséquè, La Conferència, Chaufa).</li><li>Fase 2: eines amb dades (Lavender, LocalTeach, ProjectAI, Ateneu).</li><li>Fase 3: temps real i jocs (Naan, Tiramisú, Farmia, Octavià).</li></ul></div>
+    <figure style="margin:0"><img src="captures/lavender.webp" alt="" width="1100" height="688" loading="lazy"><figcaption>Lavender, una de les eines provades el 24 de desembre.</figcaption></figure>
+  </div>
+</div>
+<div role="tabpanel" id="pf-publicacio" aria-labelledby="fase-publicacio" tabindex="0" hidden>
+  <div class="panell">
+    <div><h3>La publicació</h3><p>Quan el codi està a punt, es puja a GitHub i GitHub Pages el publica en un minut a mehillana.github.io. Després, Google Search Console i un mapa del lloc ajuden que les eines surtin als cercadors.</p><ul><li>Cada eina té la seva adreça: mehillana.github.io/nom.</li><li>Títols, descripcions i dades estructurades per a Google.</li><li>Sense publicitat ni galetes de seguiment.</li></ul></div>
+    <figure style="margin:0"><img src="captures/portafoli.webp" alt="" width="1100" height="688" loading="lazy"><figcaption>El portafoli, on es presenta cada eina.</figcaption></figure>
+  </div>
+</div>
+<div role="tabpanel" id="pf-despres" aria-labelledby="fase-despres" tabindex="0" hidden>
+  <div class="panell">
+    <div><h3>I després</h3><p>Una eina publicada no està acabada: es manté, es corregeix i es millora amb el que diu la gent. Aviat una Raspberry Pi a casa farà de servidor propi per als Premis, el multijugador d’Octavià i el xat de Naan.</p><ul><li>Una cosa nova al mes, com a molt.</li><li>L’última setmana de cada mes, només arreglar i provar.</li><li>Escoltar qui fa servir les eines.</li></ul></div>
+    <figure style="margin:0"><img src="captures/naan.webp" alt="" width="1100" height="688" loading="lazy"><figcaption>Naan: el xat passarà per la Pi de casa.</figcaption></figure>
+  </div>
+</div>
+</div>
+
+<h2 id="eines">Les 12 eines, una per una</h2>
+<p class="intro">Cada pestanya té una captura real de l’eina, quan va néixer, quants canvis porta i amb què està feta.</p>
+<div class="pestanyes">
+<div role="tablist" aria-label="Eines de /mehillana"><button role="tab" id="eina-lavender" aria-controls="p-lavender">Lavender</button><button role="tab" id="eina-portafoli" aria-controls="p-portafoli">Portafoli</button><button role="tab" id="eina-chaufa" aria-controls="p-chaufa">Chaufa</button><button role="tab" id="eina-naan" aria-controls="p-naan">Naan</button><button role="tab" id="eina-farmia" aria-controls="p-farmia">Farmia</button><button role="tab" id="eina-noseque" aria-controls="p-noseque">Noséquè</button><button role="tab" id="eina-laconferencia" aria-controls="p-laconferencia">La Conferència</button><button role="tab" id="eina-localteach" aria-controls="p-localteach">LocalTeach</button><button role="tab" id="eina-projectai" aria-controls="p-projectai">ProjectAI</button><button role="tab" id="eina-ateneu" aria-controls="p-ateneu">Ateneu</button><button role="tab" id="eina-tiramisu" aria-controls="p-tiramisu">Tiramisú</button><button role="tab" id="eina-octavia" aria-controls="p-octavia">Octavià</button></div>
+<div role="tabpanel" id="p-lavender" aria-labelledby="eina-lavender" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/lavender.webp" alt="Captura de pantalla de Lavender" width="1100" height="688" loading="lazy"><figcaption>Lavender, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 10 d’octubre de 2026</span><h3>Lavender</h3><p>Calendari que entén frases escrites en català, anglès, francès i aranès, i ho fa tot al teu dispositiu.</p><p style="color:var(--mut)">La primera eina: el seu primer commit és el dia que va néixer /mehillana. Té un motor propi per entendre frases com «sopar dijous a les 9».</p>
+    <div class="dades"><span>88 commits</span><span>11.800 línies</span><span>React · TypeScript · Vite · Tailwind</span></div>
+    <a class="boto" href="https://mehillana.github.io/lavender/">Obre Lavender →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-portafoli" aria-labelledby="eina-portafoli" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/portafoli.webp" alt="Captura de pantalla de Portafoli" width="1100" height="688" loading="lazy"><figcaption>Portafoli, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 12 d’octubre de 2026</span><h3>Portafoli</h3><p>La web de l’Etienne: projectes, il·lustracions, Premis mehillana i mode fosc.</p><p style="color:var(--mut)">És la segona eina amb més canvis: cada projecte nou hi deixa rastre.</p>
+    <div class="dades"><span>73 commits</span><span>3.900 línies</span><span>HTML · CSS · JavaScript</span></div>
+    <a class="boto" href="https://mehillana.github.io/mehillana/">Obre Portafoli →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-chaufa" aria-labelledby="eina-chaufa" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/chaufa.webp" alt="Captura de pantalla de Chaufa" width="1100" height="688" loading="lazy"><figcaption>Chaufa, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 13 d’octubre de 2026</span><h3>Chaufa</h3><p>Llenguatge de programació que es llegeix com una llista de coses a fer, en català o en anglès.</p><p style="color:var(--mut)">L’intèrpret és un sol fitxer de Python; el playground el reprodueix al navegador. Té 78 funcions, cadascuna amb nom en català i en anglès.</p>
+    <div class="dades"><span>26 commits</span><span>3.100 línies</span><span>Python · JavaScript</span></div>
+    <a class="boto" href="https://mehillana.github.io/chaufa/">Obre Chaufa →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-naan" aria-labelledby="eina-naan" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/naan.webp" alt="Captura de pantalla de Naan" width="1100" height="688" loading="lazy"><figcaption>Naan, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 22 de novembre de 2026</span><h3>Naan</h3><p>Xat amb sales en directe, notes de veu i pissarra, xifrat de punta a punta.</p><p style="color:var(--mut)">La més gran en línies de codi. El codi de sala, de 16 caràcters, és alhora la clau del xifratge.</p>
+    <div class="dades"><span>22 commits</span><span>13.400 línies</span><span>React · TypeScript · MQTT · AES-GCM</span></div>
+    <a class="boto" href="https://mehillana.github.io/naan/">Obre Naan →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-farmia" aria-labelledby="eina-farmia" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/farmia.webp" alt="Captura de pantalla de Farmia" width="1100" height="688" loading="lazy"><figcaption>Farmia, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 22 de novembre de 2026</span><h3>Farmia</h3><p>Aventura de gestió en un poble de muntanya, amb mode clàssic i mode apocalíptic.</p><p style="color:var(--mut)">Un joc 3D sencer en un sol fitxer HTML, amb partida desada al navegador.</p>
+    <div class="dades"><span>26 commits</span><span>9.200 línies</span><span>JavaScript · three.js</span></div>
+    <a class="boto" href="https://mehillana.github.io/farmia/">Obre Farmia →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-noseque" aria-labelledby="eina-noseque" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/noseque.webp" alt="Captura de pantalla de Noséquè" width="1100" height="688" loading="lazy"><figcaption>Noséquè, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 22 de novembre de 2026</span><h3>Noséquè</h3><p>112 articles de cultura, llengua, geografia i actualitat, amb estètica de llibreta.</p><p style="color:var(--mut)">Els articles nous porten sempre les fonts. N’hi ha 30 de Llengua.</p>
+    <div class="dades"><span>29 commits</span><span>850 línies</span><span>HTML · JavaScript</span></div>
+    <a class="boto" href="https://mehillana.github.io/noseque/">Obre Noséquè →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-laconferencia" aria-labelledby="eina-laconferencia" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/laconferencia.webp" alt="Captura de pantalla de La Conferència" width="1100" height="688" loading="lazy"><figcaption>La Conferència, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 26 de novembre de 2026</span><h3>La Conferència</h3><p>Webcòmic satíric en català, dibuixat per l’Etienne.</p><p style="color:var(--mut)">32 tires, cadascuna amb el seu propi enllaç per compartir-la.</p>
+    <div class="dades"><span>29 commits</span><span>350 línies</span><span>HTML · il·lustració</span></div>
+    <a class="boto" href="https://mehillana.github.io/laconferencia/">Obre La Conferència →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-localteach" aria-labelledby="eina-localteach" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/localteach.webp" alt="Captura de pantalla de LocalTeach" width="1100" height="688" loading="lazy"><figcaption>LocalTeach, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 29 de novembre de 2026</span><h3>LocalTeach</h3><p>Alternativa lliure a Google Classroom, en català i anglès, sense comptes.</p><p style="color:var(--mut)">Les classes viatgen d’un aparell a l’altre amb un codi (LT1) o un enllaç.</p>
+    <div class="dades"><span>18 commits</span><span>7.000 línies</span><span>React · TypeScript · Tailwind</span></div>
+    <a class="boto" href="https://mehillana.github.io/localteach/">Obre LocalTeach →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-projectai" aria-labelledby="eina-projectai" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/projectai.webp" alt="Captura de pantalla de ProjectAI" width="1100" height="688" loading="lazy"><figcaption>ProjectAI, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 10 de desembre de 2026</span><h3>ProjectAI</h3><p>Organitzador de projectes amb tauler, carpetes, vista en galàxia i estètica de vidre gelatinós.</p><p style="color:var(--mut)">Tots els seus commits són de desembre. Entén frases com «Podcast: guió, gravació».</p>
+    <div class="dades"><span>27 commits</span><span>6.800 línies</span><span>React · TypeScript · Tailwind</span></div>
+    <a class="boto" href="https://mehillana.github.io/projectai/">Obre ProjectAI →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-ateneu" aria-labelledby="eina-ateneu" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/ateneu.webp" alt="Captura de pantalla de Ateneu" width="1100" height="688" loading="lazy"><figcaption>Ateneu, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 18 de desembre de 2026</span><h3>Ateneu</h3><p>Formació universitària gratuïta: 5 cursos, 80 lliçons, 320 exercicis i 5 laboratoris.</p><p style="color:var(--mut)">Un test comprova que cadascun dels 320 exercicis té una resposta vàlida.</p>
+    <div class="dades"><span>16 commits</span><span>10.800 línies</span><span>React · TypeScript · Tailwind</span></div>
+    <a class="boto" href="https://mehillana.github.io/ateneu/">Obre Ateneu →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-tiramisu" aria-labelledby="eina-tiramisu" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/tiramisu.webp" alt="Captura de pantalla de Tiramisú" width="1100" height="688" loading="lazy"><figcaption>Tiramisú, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 19 de desembre de 2026</span><h3>Tiramisú</h3><p>La IA de /mehillana: pensa al teu navegador, en català, i no envia res enlloc.</p><p style="color:var(--mut)">Té dos modes: una IA de veritat que es descarrega al navegador i un mode «català perfecte» fet amb regles.</p>
+    <div class="dades"><span>12 commits</span><span>1.700 línies</span><span>JavaScript · WebLLM · WebGPU</span></div>
+    <a class="boto" href="https://mehillana.github.io/tiramisu/">Obre Tiramisú →</a></div>
+  </div>
+</div>
+<div role="tabpanel" id="p-octavia" aria-labelledby="eina-octavia" tabindex="0" hidden>
+  <div class="panell">
+    <figure style="margin:0"><img src="captures/octavia.webp" alt="Captura de pantalla de Octavià" width="1100" height="688" loading="lazy"><figcaption>Octavià, captura real del 24 de desembre de 2026.</figcaption></figure>
+    <div><span class="etiq">Des del 22 de desembre de 2026</span><h3>Octavià</h3><p>Joc 3D de món obert al centre de Sant Cugat, amb dues històries, vehicles i minijocs.</p><p style="color:var(--mut)">Els carrers i els edificis surten de les dades obertes d’OpenStreetMap. La més jove de totes.</p>
+    <div class="dades"><span>18 commits</span><span>4.900 línies</span><span>JavaScript · three.js · OpenStreetMap</span></div>
+    <a class="boto" href="https://mehillana.github.io/octavia/">Obre Octavià →</a></div>
+  </div>
+</div>
+</div>
+
+<h2 id="cronologia">Cronologia</h2>
+<p class="intro">El dia del primer commit de cada eina. /mehillana va començar amb Lavender, el 10 d’octubre de 2026.</p>
+<ol class="crono"><li><time datetime="2026-10-10">10 d’octubre de 2026</time><b>Lavender</b><span>Calendari que entén frases escrites en català, anglès, francès i aranès, i ho fa tot al teu dispositiu.</span></li><li><time datetime="2026-10-12">12 d’octubre de 2026</time><b>Portafoli</b><span>La web de l’Etienne: projectes, il·lustracions, Premis mehillana i mode fosc.</span></li><li><time datetime="2026-10-13">13 d’octubre de 2026</time><b>Chaufa</b><span>Llenguatge de programació que es llegeix com una llista de coses a fer, en català o en anglès.</span></li><li><time datetime="2026-11-22">22 de novembre de 2026</time><b>Naan</b><span>Xat amb sales en directe, notes de veu i pissarra, xifrat de punta a punta.</span></li><li><time datetime="2026-11-22">22 de novembre de 2026</time><b>Farmia</b><span>Aventura de gestió en un poble de muntanya, amb mode clàssic i mode apocalíptic.</span></li><li><time datetime="2026-11-22">22 de novembre de 2026</time><b>Noséquè</b><span>112 articles de cultura, llengua, geografia i actualitat, amb estètica de llibreta.</span></li><li><time datetime="2026-11-26">26 de novembre de 2026</time><b>La Conferència</b><span>Webcòmic satíric en català, dibuixat per l’Etienne.</span></li><li><time datetime="2026-11-29">29 de novembre de 2026</time><b>LocalTeach</b><span>Alternativa lliure a Google Classroom, en català i anglès, sense comptes.</span></li><li><time datetime="2026-12-10">10 de desembre de 2026</time><b>ProjectAI</b><span>Organitzador de projectes amb tauler, carpetes, vista en galàxia i estètica de vidre gelatinós.</span></li><li><time datetime="2026-12-18">18 de desembre de 2026</time><b>Ateneu</b><span>Formació universitària gratuïta: 5 cursos, 80 lliçons, 320 exercicis i 5 laboratoris.</span></li><li><time datetime="2026-12-19">19 de desembre de 2026</time><b>Tiramisú</b><span>La IA de /mehillana: pensa al teu navegador, en català, i no envia res enlloc.</span></li><li><time datetime="2026-12-22">22 de desembre de 2026</time><b>Octavià</b><span>Joc 3D de món obert al centre de Sant Cugat, amb dues històries, vehicles i minijocs.</span></li><li><time datetime="2026-12-24">24 de desembre de 2026</time><b>Eines impecables</b><span>Les 12 eines es proven de principi a fi i se n’arreglen 10 errors.</span></li></ol>
+
+<h2 id="canvis">Quants canvis té cada eina</h2>
+<p class="intro">Commits de cada eina. El tram més clar de cada barra són els del desembre de 2026: més de la meitat de tota la feina.</p>
+<div class="barres" role="img" aria-label="Commits per eina: Lavender 88, Portafoli 73, Noséquè 29, La Conferència 29, ProjectAI 27, Farmia 26, Chaufa 26, Naan 22, LocalTeach 18, Octavià 18, Ateneu 16, Tiramisú 12"><div class="barra"><span>Lavender</span><i class="des" style="width:100.0%;--d:74%" title="88 commits, 23 al desembre"></i><b>88</b></div><div class="barra"><span>Portafoli</span><i class="des" style="width:83.0%;--d:52%" title="73 commits, 35 al desembre"></i><b>73</b></div><div class="barra"><span>Noséquè</span><i class="des" style="width:33.0%;--d:38%" title="29 commits, 18 al desembre"></i><b>29</b></div><div class="barra"><span>La Conferència</span><i class="des" style="width:33.0%;--d:31%" title="29 commits, 20 al desembre"></i><b>29</b></div><div class="barra"><span>ProjectAI</span><i class="des" style="width:30.7%;--d:0%" title="27 commits, 27 al desembre"></i><b>27</b></div><div class="barra"><span>Chaufa</span><i class="des" style="width:29.5%;--d:50%" title="26 commits, 13 al desembre"></i><b>26</b></div><div class="barra"><span>Farmia</span><i class="des" style="width:29.5%;--d:46%" title="26 commits, 14 al desembre"></i><b>26</b></div><div class="barra"><span>Naan</span><i class="des" style="width:25.0%;--d:32%" title="22 commits, 15 al desembre"></i><b>22</b></div><div class="barra"><span>LocalTeach</span><i class="des" style="width:20.5%;--d:22%" title="18 commits, 14 al desembre"></i><b>18</b></div><div class="barra"><span>Octavià</span><i class="des" style="width:20.5%;--d:0%" title="18 commits, 18 al desembre"></i><b>18</b></div><div class="barra"><span>Ateneu</span><i class="des" style="width:18.2%;--d:0%" title="16 commits, 16 al desembre"></i><b>16</b></div><div class="barra"><span>Tiramisú</span><i class="des" style="width:13.6%;--d:0%" title="12 commits, 12 al desembre"></i><b>12</b></div></div>
+<p class="llegenda">Dades del 24 de desembre de 2026. La portada mehillana.github.io en suma 7 més.</p>
+
+<h2 id="principis">Les normes de la casa</h2>
+<div class="graella">
+<div class="targeta"><h3>En català</h3><p>Totes les eines funcionen en català de manera predeterminada, i moltes també en altres llengües.</p></div>
+<div class="targeta"><h3>Gratuït i obert</h3><p>Sense pagar, sense publicitat i amb el codi a la vista de tothom.</p></div>
+<div class="targeta"><h3>Les teves dades, a casa</h3><p>La majoria d’eines no demanen compte i guarden tot al teu dispositiu.</p></div>
+<div class="targeta"><h3>Una persona al capdavant</h3><p>La IA ajuda a programar, però cada decisió la pren i la revisa l’Etienne.</p></div>
+</div>
+
+<footer>Fet per <a href="https://mehillana.github.io/mehillana/">Etienne González Zárate</a> a Sant Cugat del Vallès · Codi obert a <a href="https://github.com/mehillana">github.com/mehillana</a> · <a href="../cataladigital/">Què fem pel català →</a></footer>
+</main>
+<script src="../pestanyes.js?v=1" defer></script>
+</body>
+</html>
