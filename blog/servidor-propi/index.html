@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>/mehillana ja té servidor propi: una Raspberry Pi a casa · Blog de /mehillana</title>
+<meta name="description" content="Des d’avui, els Premis, el multijugador d’Octavià, el xat de Naan i Meh OS passen per un ordinador petit a casa meva.">
+<meta name="author" content="Etienne González Zárate (/mehillana)">
+<meta property="og:type" content="article"><meta property="og:locale" content="ca_ES"><meta property="og:site_name" content="/mehillana">
+<meta property="og:title" content="/mehillana ja té servidor propi: una Raspberry Pi a casa · Blog de /mehillana"><meta property="og:description" content="Des d’avui, els Premis, el multijugador d’Octavià, el xat de Naan i Meh OS passen per un ordinador petit a casa meva.">
+<meta property="og:url" content="https://mehillana.github.io/blog/servidor-propi/"><meta property="og:image" content="https://mehillana.github.io/creacio/captures/mehos-pi.webp">
+<link rel="canonical" href="https://mehillana.github.io/blog/servidor-propi/">
+<link rel="alternate" type="application/rss+xml" title="Blog de /mehillana" href="/blog/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "/mehillana ja té servidor propi: una Raspberry Pi a casa", "description": "Des d’avui, els Premis, el multijugador d’Octavià, el xat de Naan i Meh OS passen per un ordinador petit a casa meva.", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ca", "url": "https://mehillana.github.io/blog/servidor-propi/", "mainEntityOfPage": "https://mehillana.github.io/blog/servidor-propi/", "image": "https://mehillana.github.io/creacio/captures/mehos-pi.webp", "author": {"@type": "Person", "@id": "https://mehillana.github.io/#etienne", "name": "Etienne González Zárate", "url": "https://mehillana.github.io/"}, "publisher": {"@type": "Person", "@id": "https://mehillana.github.io/#etienne", "name": "Etienne González Zárate", "url": "https://mehillana.github.io/"}, "isPartOf": {"@type": "Blog", "name": "Blog de /mehillana", "url": "https://mehillana.github.io/blog/"}}</script>
+<meta name="theme-color" content="#faf8f4">
+<link rel="icon" type="image/png" href="/mehillana/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Mona+Sans:wdth,wght@100..112,400..850&display=swap">
+<link rel="stylesheet" href="/comu.css?v=2">
+<style>
+.entrades{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.entrades a{display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:center;padding:16px;border:1px solid var(--lin);border-radius:18px;background:var(--sup);text-decoration:none}
+.entrades img{width:100%;aspect-ratio:1.414;object-fit:cover;border-radius:12px;border:1px solid var(--lin);background:#fff}
+.entrades time,.article time{font:500 .78rem "JetBrains Mono",monospace;color:var(--mut);letter-spacing:.05em}
+.entrades b{display:block;font-size:1.3rem;font-weight:800;line-height:1.2;margin:4px 0 6px}
+.entrades span{color:var(--mut)}
+.article{max-width:720px}.article h1{font-size:clamp(2.2rem,6vw,3.6rem)}
+.article p,.article li{font-size:1.08rem}.article li{margin:6px 0}
+.article figure{margin:24px 0}.article figure img,.article .portada{width:100%;height:auto;border-radius:16px;border:1px solid var(--lin);display:block;background:#fff}
+.article figcaption{font-size:.88rem;color:var(--mut);margin-top:8px}
+.article h2{margin-top:40px}
+.tornar{display:inline-block;margin-top:36px}
+@media (max-width:640px){.entrades a{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header class="cap"><a class="logo" href="/"><span>/</span>mehillana</a>
+<nav aria-label="Seccions"><a href="/">Inici</a><a href="/mehillana/">Eines</a><a href="/cataladigital/">Català digital</a><a href="/creacio/">Creació</a><a href="/blog/" aria-current="page">Blog</a></nav></header>
+<article class="article">
+<p class="et"><time datetime="2026-12-25">25 de desembre de 2026</time></p>
+<h1>/mehillana ja té servidor propi: una Raspberry Pi a casa</h1>
+<p class="sub">Des d’avui, els Premis, el multijugador d’Octavià, el xat de Naan i Meh OS passen per un ordinador petit a casa meva.</p>
+<img class="portada" src="/creacio/captures/mehos-pi.webp" alt="Pantalla d’inici de Meh OS, que ara té bústia a la Raspberry Pi">
+<p>Avui, dia de Nadal, /mehillana ha fet un pas que feia setmanes que preparava: ja té servidor propi. És una <b>Raspberry Pi 5</b>, un ordinador de la mida d’una galeta, que viu a casa meva connectat al router.</p>
+<h2>Què fa la Pi</h2>
+<ul>
+<li><b>Premis mehillana:</b> les candidatures del formulari es guarden a casa, no a cap servei d’una altra empresa.</li>
+<li><b>Octavià:</b> el joc del barri ja té multijugador. Veus els altres jugadors passejant per Sant Cugat i hi pots parlar si els tens a prop.</li>
+<li><b>Naan:</b> el xat en directe passa per la Pi en lloc de servidors públics d’altres. Si la Pi s’apaga, Naan torna sol als servidors públics.</li>
+<li><b>Meh OS:</b> si algú et truca o t’escriu mentre tens Meh OS tancat, la Pi guarda el missatge i t’avisa.</li>
+</ul>
+<h2>I la privacitat?</h2>
+<p>Els missatges de Naan i de Meh OS van xifrats d’extrem a extrem. La Pi els guarda i els reenvia, però no els pot llegir: només els poden obrir les dues persones que parlen.</p>
+<h2>Què no canvia</h2>
+<p>Les webs continuen al mateix lloc, a <a href="/">mehillana.github.io</a>, i el codi continua obert a GitHub. La Pi en té una còpia que s’actualitza sola cada 30 minuts.</p>
+<p>Per què ho faig? Perquè vull que el que és important de /mehillana depengui de nosaltres. És un pas petit, però és un pas cap a la sobirania tecnològica.</p>
+<a class="boto buit tornar" href="/blog/">← Totes les entrades</a>
+</article>
+<footer>Escrit per <a href="/">Etienne González Zárate</a> a Sant Cugat del Vallès · <a href="/blog/feed.xml">Subscriu-t’hi per RSS</a></footer>
+</main>
+</body>
+</html>
